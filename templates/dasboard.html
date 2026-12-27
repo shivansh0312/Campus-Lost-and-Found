@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Campus Lost and Found</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+    <nav class="navbar">
+        <h2>Campus Lost & Found</h2>
+        <div>
+            <a href="/">Home</a>
+            <a href="/lost-item">Report Lost</a>
+            <a href="/found-item">Report Found</a>
+            <a href="/login">Logout</a>
+        </div>
+    </nav>
+
+    <section class="dashboard-section">
+
+        <div class="dashboard-header">
+            <h1>Welcome to Your Dashboard!</h1>
+            <p>Manage your lost and found item reports here.</p>
+        </div>
+
+        <div class="dashboard-cards">
+
+            <div class="dashboard-card">
+                <h2 id="lostCount">0</h2>
+                <p>Lost Items Reported</p>
+            </div>
+
+            <div class="dashboard-card">
+                <h2 id="foundCount">0</h2>
+                <p>Found Items Reported</p>
+            </div>
+
+            <div class="dashboard-card">
+                <h2 id="totalCount">0</h2>
+                <p>Total Reports</p>
+            </div>
+
+        </div>
+
+        <div class="dashboard-actions">
+            <a href="/lost-item" class="dashboard-btn">
+                + Report Lost Item
+            </a>
+
+            <a href="/found-item" class="dashboard-btn">
+                + Report Found Item
+            </a>
+        </div>
+
+        <div class="dashboard-items">
+            <h2>My Reported Items</h2>
+
+            <div id="itemsContainer">
+                <p>Your reported items will appear here.</p>
+            </div>
+        </div>
+
+    </section>
+
+    <footer>
+        <p>© 2026 Campus Lost and Found Platform</p>
+    </footer>
+
+</body>
+</html>
