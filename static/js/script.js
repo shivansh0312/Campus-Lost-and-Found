@@ -1,0 +1,1 @@
+console.log("Campus Lost and Found Platform Loaded");
