@@ -4,70 +4,111 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dashboard - Campus Lost and Found</title>
-    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
-</head>
-<body>
 
-    <nav class="navbar">
-        <h2>Campus Lost & Found</h2>
-        <div>
+    <title>Dashboard - Campus Lost and Found</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body class="dashboard-page">
+
+    <nav class="dashboard-navbar">
+        <h2>Campus <span>Lost & Found</span></h2>
+
+        <div class="dashboard-nav-links">
             <a href="/">Home</a>
-            <a href="/lost-item">Report Lost</a>
-            <a href="/found-item">Report Found</a>
-            <a href="/login">Logout</a>
+            <a href="/lost-item">Lost Item</a>
+            <a href="/found-item">Found Item</a>
+            <a href="#" id="logoutBtn" class="logout-link">Logout</a>
         </div>
     </nav>
 
-    <section class="dashboard-section">
+    <main class="dashboard-main">
 
-        <div class="dashboard-header">
-            <h1>Welcome to Your Dashboard!</h1>
-            <p>Manage your lost and found item reports here.</p>
-        </div>
+        <section class="dashboard-welcome">
+            <div>
+                <p class="dashboard-subtitle">STUDENT DASHBOARD</p>
+                <h1>Welcome to Your Dashboard!</h1>
+                <p>Manage your lost and found item reports easily.</p>
+            </div>
+        </section>
 
-        <div class="dashboard-cards">
+        <section class="dashboard-stats">
 
-            <div class="dashboard-card">
-                <h2 id="lostCount">0</h2>
-                <p>Lost Items Reported</p>
+            <div class="stat-card lost-stat">
+                <div class="stat-icon">🔍</div>
+                <div>
+                    <h2 id="lostCount">0</h2>
+                    <p>Lost Items Reported</p>
+                </div>
             </div>
 
-            <div class="dashboard-card">
-                <h2 id="foundCount">0</h2>
-                <p>Found Items Reported</p>
+            <div class="stat-card found-stat">
+                <div class="stat-icon">📦</div>
+                <div>
+                    <h2 id="foundCount">0</h2>
+                    <p>Found Items Reported</p>
+                </div>
             </div>
 
-            <div class="dashboard-card">
-                <h2 id="totalCount">0</h2>
-                <p>Total Reports</p>
+            <div class="stat-card total-stat">
+                <div class="stat-icon">📊</div>
+                <div>
+                    <h2 id="totalCount">0</h2>
+                    <p>Total Reports</p>
+                </div>
             </div>
 
-        </div>
+        </section>
 
-        <div class="dashboard-actions">
-            <a href="/lost-item" class="dashboard-btn">
-                + Report Lost Item
-            </a>
+        <section class="dashboard-quick-actions">
 
-            <a href="/found-item" class="dashboard-btn">
-                + Report Found Item
-            </a>
-        </div>
+            <h2>Quick Actions</h2>
+            <p>Choose what you want to do.</p>
 
-        <div class="dashboard-items">
-            <h2>My Reported Items</h2>
+            <div class="action-cards">
 
-            <div id="itemsContainer">
+                <a href="/lost-item" class="action-card">
+                    <span class="action-icon">🔎</span>
+                    <h3>Report Lost Item</h3>
+                    <p>Report an item you have lost on campus.</p>
+                    <span class="action-link">Report Now →</span>
+                </a>
+
+                <a href="/found-item" class="action-card">
+                    <span class="action-icon">🎒</span>
+                    <h3>Report Found Item</h3>
+                    <p>Help someone recover their lost belongings.</p>
+                    <span class="action-link">Report Now →</span>
+                </a>
+
+            </div>
+
+        </section>
+
+        <section class="dashboard-items-section">
+
+            <div class="items-heading">
+                <div>
+                    <h2>My Reported Items</h2>
+                    <p>View your submitted lost and found reports.</p>
+                </div>
+            </div>
+
+            <div id="itemsContainer" class="items-container">
                 <p>Your reported items will appear here.</p>
             </div>
-        </div>
 
-    </section>
+        </section>
 
-    <footer>
+    </main>
+
+    <footer class="dashboard-footer">
         <p>© 2026 Campus Lost and Found Platform</p>
     </footer>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
 
 </body>
 </html>
