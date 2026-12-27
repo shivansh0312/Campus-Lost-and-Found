@@ -4,16 +4,19 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Login - Campus Lost and Found</title>
 
     <link rel="stylesheet"
     href="{{ url_for('static', filename='css/style.css') }}">
 </head>
+
 <body>
 
 <header>
     <nav class="navbar">
         <h2>Campus Lost & Found</h2>
+
         <div class="nav-links">
             <a href="/">Home</a>
             <a href="/register">Register</a>
@@ -24,18 +27,30 @@
 <section class="login-section">
 
     <div class="login-box">
+
         <h1>Welcome Back!</h1>
+
         <p>Login to your Campus Lost and Found account.</p>
 
         <form id="loginForm">
 
             <label>Email Address</label>
-            <input type="email" id="email"
-                   placeholder="Enter your email" required>
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Enter your email"
+                required
+            >
 
             <label>Password</label>
-            <input type="password" id="password"
-                   placeholder="Enter your password" required>
+
+            <input
+                type="password"
+                id="password"
+                placeholder="Enter your password"
+                required
+            >
 
             <button type="submit" class="login-btn">
                 Login
@@ -54,6 +69,7 @@
 
 </section>
 
+<!-- JavaScript Connection -->
 <script src="{{ url_for('static', filename='js/script.js') }}"></script>
 
 </body>
