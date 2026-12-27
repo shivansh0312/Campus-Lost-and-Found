@@ -176,3 +176,68 @@ footer {
     text-decoration: none;
     font-weight: bold;
 }
+
+.register-section {
+    min-height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+.register-box {
+    background: white;
+    width: 100%;
+    max-width: 450px;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px #00000015;
+}
+
+.register-box h1 {
+    text-align: center;
+    color: #172554;
+    margin-bottom: 10px;
+}
+
+.register-box > p {
+    text-align: center;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+.register-box label {
+    display: block;
+    margin: 13px 0 7px;
+    font-weight: bold;
+}
+
+.register-box input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.register-btn {
+    width: 100%;
+    padding: 13px;
+    margin-top: 22px;
+    border: none;
+    border-radius: 6px;
+    background: #2563eb;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.register-box .login-link {
+    margin-top: 20px;
+    margin-bottom: 0;
+}
+
+.login-link a {
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: bold;
+}
