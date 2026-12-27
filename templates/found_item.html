@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Report Found Item - Campus Lost and Found</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<header>
+    <nav class="navbar">
+        <h2>Campus Lost & Found</h2>
+        <div class="nav-links">
+            <a href="/">Home</a>
+            <a href="/dashboard">Dashboard</a>
+            <a href="/lost-item">Lost Item</a>
+            <a href="/found-item">Found Item</a>
+        </div>
+    </nav>
+</header>
+
+<section class="found-section">
+    <div class="found-box">
+
+        <h1>Report a Found Item</h1>
+        <p>Found something on campus? Help its owner find it.</p>
+
+        <form id="foundForm">
+
+            <label>Item Name</label>
+            <input type="text" id="item_name" name="item_name"
+                   placeholder="Enter found item name" minlength="2" required>
+
+            <label>Category</label>
+            <select id="category" name="category" required>
+                <option value="">Select Category</option>
+                <option value="Electronics">Electronics</option>
+                <option value="Books and Notes">Books and Notes</option>
+                <option value="Clothing">Clothing</option>
+                <option value="Accessories">Accessories</option>
+                <option value="Documents">Documents</option>
+                <option value="Other">Other</option>
+            </select>
+
+            <label>Description</label>
+            <textarea id="description" name="description"
+                      placeholder="Describe the item..."
+                      rows="4" minlength="5" required></textarea>
+
+            <label>Found Location</label>
+            <input type="text" id="location" name="location"
+                   placeholder="Where did you find it?" minlength="2" required>
+
+            <label>Found Date</label>
+            <input type="date" id="item_date" name="item_date" required>
+
+            <label>Upload Item Image (Optional)</label>
+            <input type="file" id="item_image" name="item_image"
+                   accept=".jpg,.jpeg,.png,.webp">
+
+            <small>Accepted formats: JPG, PNG, WEBP (Maximum 5 MB)</small>
+
+            <button type="submit" class="found-btn">
+                Submit Found Item
+            </button>
+
+        </form>
+
+        <p id="message"></p>
+
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Campus Lost and Found Platform</p>
+</footer>
+
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</body>
+</html>
